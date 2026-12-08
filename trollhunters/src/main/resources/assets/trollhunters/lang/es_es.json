@@ -1,0 +1,16 @@
+{
+  "item.trollhunters.amulet_of_merlin": "Amuleto de Merlín",
+  "item.trollhunters.amulet_of_merlin.desc": "El Amuleto del Cazatroles. Una magia ancestral dormita en su interior.",
+  "item.trollhunters.amulet_of_merlin.desc2": "Equípalo en su ranura y pulsa %s para transformarte.",
+  "item.trollhunters.trollhunter_helmet": "Yelmo del Cazatroles",
+  "item.trollhunters.trollhunter_chestplate": "Peto del Cazatroles",
+  "item.trollhunters.trollhunter_leggings": "Grebas del Cazatroles",
+  "item.trollhunters.trollhunter_boots": "Botas del Cazatroles",
+  "item.trollhunters.trollhunter_sword": "Espada del Cazatroles",
+  "itemGroup.trollhunters": "Trollhunters",
+  "key.trollhunters.transform": "Transformarse (Amuleto de Merlín)",
+  "key.categories.trollhunters": "Trollhunters",
+  "message.trollhunters.need_amulet": "Necesitas el Amuleto de Merlín en su ranura de inventario.",
+  "curios.identifier.amulet": "Amuleto",
+  "curios.modifiers.amulet": "Cuando llevas el amuleto:"
+}

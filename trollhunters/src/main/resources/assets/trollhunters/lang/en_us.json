@@ -1,0 +1,16 @@
+{
+  "item.trollhunters.amulet_of_merlin": "Amulet of Merlin",
+  "item.trollhunters.amulet_of_merlin.desc": "The Trollhunter's Amulet. Ancient magic sleeps inside.",
+  "item.trollhunters.amulet_of_merlin.desc2": "Equip it in its slot and press %s to transform.",
+  "item.trollhunters.trollhunter_helmet": "Trollhunter Helm",
+  "item.trollhunters.trollhunter_chestplate": "Trollhunter Chestplate",
+  "item.trollhunters.trollhunter_leggings": "Trollhunter Greaves",
+  "item.trollhunters.trollhunter_boots": "Trollhunter Boots",
+  "item.trollhunters.trollhunter_sword": "Trollhunter Sword",
+  "itemGroup.trollhunters": "Trollhunters",
+  "key.trollhunters.transform": "Transform (Amulet of Merlin)",
+  "key.categories.trollhunters": "Trollhunters",
+  "message.trollhunters.need_amulet": "You need the Amulet of Merlin in its inventory slot.",
+  "curios.identifier.amulet": "Amulet",
+  "curios.modifiers.amulet": "When worn:"
+}

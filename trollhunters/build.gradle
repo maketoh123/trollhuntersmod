@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+version = '1.0.0'
+group = 'com.trollhunters'
+base { archivesName = 'trollhunters' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.theillusivec4.top/' }   // Curios API
+}
+
+neoForge {
+    version = '21.1.172'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { trollhunters { sourceSet sourceSets.main } }
+}
+
+dependencies {
+    // Curios añade el slot de inventario para el amuleto
+    implementation 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1'
+}
